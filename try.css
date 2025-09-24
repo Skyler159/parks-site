@@ -1,0 +1,600 @@
+/*Responsive design*/
+@media only screen and (min-width: 768px){
+  .col-1 {width:8.33%}
+  .col-2 {width:16.66%}
+  .col-3 {width:25%}
+  .col-4 {width:33.33%}
+  .col-5 {width:41.66%}
+  .col-6 {width:50%}
+  .col-7 {width:58.33%}
+  .col-8 {width:66.66%}
+  .col-9 {width:75%}
+  .col-10 {width:83.33%}
+  .col-11 {width:91.66%}
+  .col-12 {width:100%}
+}
+
+/* Phones */
+@media only screen and (max-width: 768px) {
+[class*="col-"] {
+  width: 100%;
+  margin-top: 1px;
+}
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+body{
+  margin: 0px; /*enables full screen of the site with no margins*/
+  background-color: #f3f3f3;
+  overflow:auto; /*made the missing scrollbar on the right appear + prevents from copying the text while scrolling*/
+}
+
+
+[class*="col-"] {
+  float: left;
+  padding: 20px;
+}
+
+/* Clear floats after the columns */
+/* .row:after {
+  content: "";
+  display: table;
+  clear: both;
+} */
+
+.row::after {
+    content: "";
+    clear: both;
+    display: block;
+}
+
+
+header{
+    background-color: #f5f5f5;
+
+}
+
+
+
+
+/*Title styling*/
+.title h1{ 
+    padding: 35px;
+    text-align: center;
+    font-size: 50px;
+    color: #3c1874;
+    transition: color 800ms; 
+    font-family: 'Caveat', cursive;
+
+} 
+
+.title h1:hover{
+  color: #932465;
+}
+
+.title a{
+  text-decoration: none;
+}
+
+/* less padding between the logo and the header title for mobile  */
+@media only screen and (max-width: 768px) {
+  .title h1{
+    padding-top: 0px;
+  }
+}
+
+/* gets rid of uncentered header elements on that particular screen size*/
+@media only screen and (max-width: 1021px) {
+  .title h1{
+    position: relative;
+    margin: 0 auto;
+  }
+}
+
+
+
+
+
+/* NAVBAR */
+
+
+.menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: rgb(119, 23, 85);
+}
+  
+.menu li {
+    display:inline;
+}
+
+.menu a{
+    display: inline-block;
+    text-align: center;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 18px;
+}
+  
+.menu a:hover {
+    background-color: rgb(99, 19, 71);
+    color: white;
+}
+
+.menu{
+  display:block;
+}
+
+
+
+/*Removes the space between the bridge image and the navbar*/
+ .headerIMG{
+  vertical-align: top;
+}
+  
+
+
+/* For the slogan on the header image */
+.containerHeader {
+  position: relative;
+  max-height: 50%;
+  display: inline-block; /* makes the container stick to the image instead of covering the whole header (logo and title) */
+}
+
+.containerHeader .titleHeader{
+  position: absolute; 
+  bottom: 0; 
+  background: rgba(0, 0, 0, 0); 
+  color: #f1f1f1;
+  text-shadow: 1px 1px black;
+  width: 100%; 
+  padding: 10px; 
+  padding-bottom: 5px;
+}
+
+.titleHeader{
+  font-size: 4vw; 
+  text-align: center; 
+  font-family: 'Marck Script', cursive;
+}
+
+
+
+/*Makes the logo responsive*/
+.logo {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  object-position: center;
+}
+
+
+
+
+
+
+/* GENERAL styling */
+
+
+
+/* Margins around the content on the page such as text, images etc */
+main{
+  margin: 30px;
+  padding: 30px;
+  
+}
+
+
+h3{
+  border-bottom: solid #932432;
+}
+
+
+
+h2{
+  font-size: 30px;
+  color: #9c2762;
+  text-shadow: 1px 1px black;
+}
+
+
+
+/* end of GENERAL styling */
+
+
+
+
+
+
+
+
+/* MAIN PAGE  */
+
+
+/* text on the main page  */ 
+article div.contentMainPage p{
+  text-align: center;
+  font-family: 'Cormorant', serif;
+  font-size: 25px;
+  font-weight: 600;
+} 
+
+article div.contentMainPage h1{
+  font-family: 'Neucha', cursive;
+  font-size: 30px;
+}
+
+.contentMainPage{
+   text-align: center;
+}
+
+
+
+
+/* positioning the images on main page  */
+.row2{
+  display: flex;
+  flex-wrap:wrap;
+  padding: 0 4px;
+}
+
+.column {
+  flex: 50%;
+  max-width: 50%;
+  padding: 0 30px;
+}
+
+.column img {
+  margin-top: 50px;
+  vertical-align:middle;
+  width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+  .column {
+    flex: 100%;
+    max-width: 100%;
+  }
+}
+
+
+.MainImages img:hover{
+  box-shadow: 3px 2px 3px 3px rgba(0, 0, 0, 0.507)
+}
+
+
+/* Titles on the thumbnails on the main/index page  */
+
+.container {
+  position: relative;
+  max-height: 50%;
+}
+
+.container .titleIMG{
+  position: absolute; 
+  bottom: 0; 
+  background: rgba(0, 0, 0, 0.5); 
+  color: #f1f1f1;
+  font-style: italic;
+  width: 100%; 
+  padding: 10px; 
+}
+
+/* the styling of title h2 here is different from the one on the other pages */
+.titleIMG h2{
+  color:white;
+  font-weight: normal;
+}
+
+/* END OF MAIN PAGE  */
+
+
+
+
+
+
+
+
+
+/* INFO PAGES */
+
+main h2{
+  font-family: 'Neucha', cursive;
+  font-size: 30px;
+}
+
+main h3{
+  font-size: 25px;
+}
+
+
+/* slider styling */
+.bxslider{
+  width: 100%;
+}
+
+.contain{
+  text-align: center;
+  margin-top: 45px;
+}
+
+
+@media screen and (max-width: 768px) {
+  .contain {
+    width: 100%;
+    padding: 2%;
+    margin-top: 20px;
+  }
+  .contentPage{
+    margin: 10px;
+  }
+} 
+
+
+/* styling all the tables */
+
+table{
+  width: 50%;
+  height: 1vw; 
+  padding-top: 30px;
+}
+
+table, th, td {
+  border: 1px solid rgb(150, 0, 75);
+  border-collapse: collapse;
+}
+th, td {
+  background-color: #e6d0e2;
+  padding: 11px;
+}
+th{
+  background-color: #d8a8cc;
+  font-size: 20px;
+}
+td{
+  font-size: 18px;
+}
+@media screen and (max-width: 768px) {
+  table {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+
+
+article p{
+  font-size: 18px;
+  margin-bottom: 40px;
+  text-align: justify;
+}
+
+
+
+/* images on the right side of the page with links to wiki and map */
+
+.sideLINKS h4{
+  font-style: italic;
+  font-size: 18px;
+}
+
+.sideLINKS {
+  padding-top:1px; 
+  padding-bottom: 1px;
+  padding-left:2vw;
+  margin-left: 7vw;
+  margin-top: 12vw;
+  border-left: 1px groove black;
+}
+
+@media screen and (max-width: 768px) {
+  .sideLINKS{
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    background-color: rgba(95, 158, 160, 0.048);
+    border: 1px groove black;
+  }
+} 
+
+
+
+
+
+/* button returning the user to the top of the page */
+#buttonTop{
+  display:block;
+  border-radius: 4px;
+  background-color: #ced8e9ad;
+  border: 1px solid;
+  padding: 10px;
+  box-shadow: 4px 4px rgba(0, 0, 0, 0.671);
+  margin-top: 3vw;
+  font-weight: bold;
+}
+#buttonTop:hover{
+  background-color: #b2bccc;
+}
+
+/* back/next buttons */
+.buttons{
+   display: inline;/* to be on one line and not overlap each other */
+}
+
+.buttons a{
+  border-radius: 4px;
+  background-color: #e5e9cead;
+  border: 1px solid;
+  padding: 8px;
+  padding-top: 9px;
+  padding-bottom: 10px;
+  box-shadow: 4px 4px rgba(0, 0, 0, 0.671);
+  margin-top: 5vw;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.buttons a:visited {
+  color: black;
+}
+
+.buttons a:hover{
+  background-color: #b8bba494;
+}
+
+
+/* END OF INFO PAGES */
+
+
+
+
+
+
+
+
+/*CONTACT PAGE*/
+
+/* header  */
+.contactsH3{
+  font-family: 'Neucha', cursive;
+  font-size: 20px;
+}
+
+
+/* Contacts form */
+  
+/* Style inputs with type="text", select elements and textareas */
+input[type=text], select, textarea {
+  width: 100%; 
+  padding: 10px; 
+  border: 1px solid  #e4b4b4; 
+  border-radius: 4px; /* Rounded borders */
+  box-sizing: border-box; 
+  margin-top: 6px; 
+  margin-bottom: 16px;
+  resize: vertical /* Resizing the textarea vertically (not horizontally) */
+}
+
+  /* When clicked on textarea */
+input[type=text]:focus, select:focus, textarea:focus { 
+  outline: none;
+  border-color: #bd7e7e;
+}
+  
+  /* Style the submit button with a specific background color etc */
+input[type=submit] {
+  background-color: #f15966;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+  
+input[type=submit]:hover {
+  background-color: #db3644;
+}
+  
+  /* Add a background color and padding around the form */
+.contactDIV {
+  border-radius: 5px;
+  background-color: #eec8d6;
+  padding: 20px;
+}
+
+.leftColumn{
+  margin-left: 5vw;
+  margin-right: 5vw;
+  margin: 4vw 2vw 3vw 5vw;
+}
+
+
+/* The additional contact info on the right side  */
+
+/* the whole container */
+.ORcontact{
+  border: palevioletred solid 1px;
+  margin: 14vw 5vw 15vw 5vw; 
+  padding: 50px 0px 40px 0px;
+}
+
+/* moves under the contact form when viewed on mobile  */
+@media screen and (max-width: 768px) {
+  .ORcontact {
+    max-width: 100%;
+  }
+}
+
+/* the contact text  */
+.ORcontacts{
+   padding-bottom: 30px;
+}
+
+/* the contact icons */
+.ORsocials{
+   
+   text-align: center;
+}
+
+/*Removes black lines between the socials' icons*/
+.removeLINE{
+  text-decoration: none;
+}
+
+/* END OF CONTACT PAGE */
+
+
+
+
+
+
+/* FOOTER  */
+
+
+.footer {
+  background-color: #174553;
+  float:left;
+  display:block;
+  width: 100%;
+  color: #ffffff;
+  font-size: 16px;
+  padding: 20px;
+  margin: 0;
+  border-top: solid 5px rgb(108, 132, 141);
+}
+
+
+.contacts{
+  text-align: left;
+  padding-top: 10px;
+  width: 100%;
+}
+
+.copyright{
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 0px;
+}
+
+.socials{
+  text-align: right;
+}
+  
+
+/*On mobile the elements of the footer are centered under one another*/
+@media only screen and (max-width: 768px) {
+  .socials {
+    text-align: center;
+    margin-top: 21px;
+  }
+  .contacts{
+     text-align: center;  
+  }
+  
+}

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Най-красивите паркове в света</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="shortcut icon" href="images/icons/flower.ico">  
+        <link href="try.css" rel="stylesheet" type="text/css"/>
+
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&display=swap" rel="stylesheet"> <!-- header  -->
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+    </head>
+    <body>
+
+      <script>
+
+    //  checks if all the fields have been filled in - if 1 or more are not - returns an alert
+     function checkEmpty() {
+       let userInputName = document.forms["contactForm"]["fname"].value; 
+         if (userInputName == "") {
+         alert("Моля, попълнете всички полета!");
+         return false;  // returns the original page so the user can go back and fill it
+       }
+      let userInputName2 = document.forms["contactForm"]["lname"].value;
+         if (userInputName2 == "") {
+         alert("Моля, попълнете всички полета!");
+         return false;
+       }
+       let userInputEmail = document.forms["contactForm"]["email"].value;
+         if (userInputEmail == "") {
+         alert("Моля, попълнете всички полета!");
+         return false;
+       }
+       let userInput = document.forms["contactForm"]["subject"].value;
+         if (userInput == "") {
+         alert("Моля, попълнете всички полета!");
+         return false;
+       }
+      }
+     
+      </script>
+
+
+<header>
+    
+  <div class="col-2">
+      <a href="index.html">
+          <img  class="logo" src="images/icons/logo222.png"  alt="logo" >
+      </a>
+  </div> 
+  
+<div class="col-8">
+<div class="title">
+<a href="index.html">
+ <h1>Най-красивите паркове в света</h1>
+</a>
+</div>
+</div>
+
+
+  <div class="containerHeader">
+  <img class="headerIMG" src="images/header.png" alt="bridge" style="width: 100%;">
+
+  <div class="titleHeader"> 
+    <p>Потопете се в красотата им!</p>
+  </div>
+</div>
+</header>
+    
+    
+    
+    <nav>
+    
+       <div class="menu">
+        <ul>
+         <li><a href="index.html">Начало</a></li>
+         <li><a href="firstP.html">Кукенкоф</a></li>
+         <li><a href="secondP.html">Рикугиен</a></li>
+         <li><a href="thirdP.html">Нонг Нуч</a></li>
+         <li><a href="forthP.html">Торес дел Пайне</a></li>
+         <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+       </div>
+    
+    </nav>
+
+
+    <article>
+      <div class="row">
+
+        <div class="col-6">
+          <div class="leftColumn">
+          <h3 class="contactsH3">Свържете се с нас</h3>
+          <div class="contactDIV">
+            <form name="contactForm" action="action_page.php" onsubmit="return checkEmpty()" method="post">
+          
+              <label for="fname">Име:</label>
+              <input type="text" id="fname" name="firstName" >
+          
+              <label for="lname">Фамилия:</label>
+              <input type="text" id="lname" name="lastName" >
+          
+              <label for="email">Имейл: </label>
+              <input type="text" id="lname" name="email" >
+
+              <label for="subject">Съобщение:</label>
+              <textarea id="subject" name="subject" style="height:200px"></textarea>
+          
+              <input type="submit" value="Изпрати">
+          
+            </form>
+          </div>
+          </div>
+        </div>
+        
+     
+        <div class="col-6">
+
+          <div class="ORcontact">
+            <div class="ORcontacts" style="text-align: center;"> <!--Centers the div-->
+              <div style="display: inline-block; text-align: left;"> <!--Makes the text inside stay aligned on the left-->
+               <address >
+               Тел.: 0894261854 <br>
+               E-mail: Parks@gmail.com<br>
+               </address>
+             </div>
+            </div>
+            
+           <div class="ORsocials">
+              <a class="removeLINE" href="https://www.instagram.com">
+                <img src="images/icons/ig.png" alt="Instagram" style="padding: 10px;" usemap="#ig">
+              </a>
+              
+              <a class="removeLINE" href="https://www.facebook.com">
+                <img src="images/icons/fb.png" alt="Facebook" style="padding: 10px;" usemap="#workmap">
+              </a>
+            
+              <a class="removeLINE" href="https://www.twitter.com">
+                <img src="images/icons/twitter.png" alt="Twitter" style="padding: 10px;" usemap="#workmap">
+              </a>
+
+              <map name="">
+
+              </map>
+
+            </div>
+            
+          </div>
+            
+        </div>
+
+      </div>
+      </article>
+
+
+      <footer> 
+
+
+        <div class="footer">
+        
+        
+        <div class="col-6">
+        <address class="contacts">
+          За контакти: <br>
+          Тел.: 0894261854 <br>
+          E-mail: Parks@gmail.com<br>
+        </address>
+        </div>
+        
+        <!-- <div class="col-5">
+        
+        </div> -->
+        
+        <div class="col-6">
+        <div class="socials">
+          <a class="removeLINE" href="https://www.instagram.com">
+            <img src="images/icons/ig.png" alt="Instagram">
+          </a>
+          
+          <a class="removeLINE" href="https://www.facebook.com">
+            <img src="images/icons/fb.png" alt="Facebook">
+          </a>
+        
+          <a class="removeLINE" href="https://www.twitter.com">
+            <img src="images/icons/twitter.png" alt="Twitter">
+          </a>
+        </div>
+        </div>
+        
+        <div class="col-12">
+        <address class="copyright">
+          VisitParks © 2012 - 2022 
+        </address>
+        </div>
+        
+        </div>
+        
+        
+        </footer>
+
+    </body>
+</html>
